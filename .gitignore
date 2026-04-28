@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local experiment outputs
+ml_save/
+
+# Datasets should not be committed
+data/
+
+# OS/editor noise
+.DS_Store
+.vscode/

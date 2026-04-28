@@ -1,0 +1,29 @@
+training_stage: contrastive
+
+method : TripletCL_CE
+
+
+training_param:
+  batch_size : 256
+  learning_rate : 0.001
+  device: cuda
+  epochs: 200
+
+model_param:
+  hidden:        60
+  last:          60
+  project_head: 10
+  n_layers : 1
+  data_name : breast
+
+  
+loss_param:
+  tao : 0.8
+  alpha: 1.0
+
+  
+fold_param:
+  fold : 2
+  
+  
+  

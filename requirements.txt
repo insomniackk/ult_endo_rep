@@ -1,0 +1,10 @@
+numpy
+Pillow
+ruamel.yaml
+scipy
+torch
+torchvision
+tqdm
+
+# Optional (only needed for experiment logging / model tracking)
+mlflow

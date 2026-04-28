@@ -1,0 +1,33 @@
+training_stage: SMCL
+
+method : SMCL_SVM
+
+training_param:
+  batch_size : 10
+  learning_rate : 0.001
+  device: cuda
+  epochs: 20
+
+model_param:
+  stage1_hidden: 50
+  stage2_hidden: 50
+  stage1_last:   50
+  stage2_last:   50
+  project_head: 10
+  n_layers : 1
+  data_name : DD
+
+  
+loss_param:
+  lambda_1 : 0.9
+  lambda_2 : 0.9
+  eta : 0.0
+  alpha: 1.0
+  hypersphere: 1
+
+
+fold_param:
+  fold : 1
+  
+  
+  
